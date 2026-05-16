@@ -1,0 +1,12 @@
+{
+  "name": "teamhub-api",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node teamhub/app.js",
+    "test": "node --test tests/smoke.test.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}
